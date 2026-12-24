@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm Supriya J 👋
 
-<!--
-**supriya112481/supriya112481** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering Undergraduate
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer | C++ Programmer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👩‍💻 About Me
+
+- 🌱 Currently strengthening my programming and problem-solving skills.
+- 💡 Interested in Software Engineering, Embedded Systems and IoT.
+- 🔭 Exploring Data Structures and Algorithms.
+- 🛠️ Enjoy building practical engineering projects.
+- 🎯 Working towards becoming a skilled Software Engineer.
+
+💻 Technical Interests
+
+- Programming: C++, C
+- Core Areas: Data Structures & Algorithms, OOP
+- Electronics: Embedded Systems, Arduino, IoT
+- Tools: Git, GitHub, Arduino IDE
+
+🚀 My Goals
+
+- Build meaningful real-world projects.
+- Improve my coding and problem-solving abilities.
+- Learn software development technologies.
+- Collaborate and contribute to open-source projects.
+
+📫 Connect With Me
+
+- LinkedIn: "My LinkedIn Profile" (https://www.linkedin.com/in/supriya-j-826052299/)
+
+---
+
+⭐ Learning continuously. Building consistently. Growing every day.
